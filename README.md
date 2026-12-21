@@ -92,15 +92,20 @@ Let V be the number of locations and E the number of roads.
 | Floyd-Warshall path lookup | O(V) |
 
 ## Output of each Module
-1. **Location Directory:**
+## 1. Location Directory:
 <img width="900" height="2626" alt="image" src="https://github.com/user-attachments/assets/d7089719-b3b4-4821-9b23-3c41c92653b1" />
-2. **City Map:**
+
+## 2. City Map:
 <img width="2368" height="2851" alt="image" src="https://github.com/user-attachments/assets/2af97379-f4cc-499f-848f-b9789b6b7a92" />
-3. **Network Check:**
+
+## 3. Network Check:
 <img width="1360" height="2601" alt="image" src="https://github.com/user-attachments/assets/49805343-81c1-430d-8ff5-cbe6a0517663" />
-4. **Fibre Network Planner:**
+
+## 4. Fibre Network Planner:
 <img width="900" height="3126" alt="image" src="https://github.com/user-attachments/assets/f7c38571-d20b-40fa-ad77-fef8ba3ec542" />
-5. **Emergency Dispatch:**
+
+## 5. Emergency Dispatch:
 <img width="900" height="2851" alt="image" src="https://github.com/user-attachments/assets/8472aaaf-1672-4dff-a239-5f39deff0949" />
-6. **Fire Station Planner:**
+
+## 6. Fire Station Planner:
 <img width="2216" height="2576" alt="image" src="https://github.com/user-attachments/assets/b4f6c88b-96ef-4785-bc6f-857918abb742" />
