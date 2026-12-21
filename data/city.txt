@@ -1,0 +1,41 @@
+15 25
+Blue_Area N
+F_6 N
+F_7 N
+G_9 N
+G_10 N
+I_8 N
+I_9 N
+H_8 N
+H_9 N
+Centaurus N
+City_Hospital H
+Shifa_Hospital H
+University N
+Main_Market N
+Airport N
+Blue_Area F_6 2.0
+Blue_Area Centaurus 1.5
+Blue_Area City_Hospital 4.0
+F_6 F_7 2.5
+F_6 G_9 3.0
+F_7 G_10 2.8
+G_9 G_10 1.7
+G_9 I_8 3.5
+G_10 I_9 2.2
+I_8 I_9 1.8
+I_8 H_8 2.4
+I_9 H_9 2.6
+H_8 H_9 1.5
+H_8 Shifa_Hospital 3.0
+H_9 University 2.0
+Centaurus University 2.5
+Centaurus Main_Market 1.2
+Main_Market University 1.8
+Main_Market Airport 12.0
+City_Hospital University 3.5
+City_Hospital Shifa_Hospital 5.0
+Shifa_Hospital University 2.0
+University Airport 10.0
+F_7 I_9 5.5
+G_10 Main_Market 4.0
